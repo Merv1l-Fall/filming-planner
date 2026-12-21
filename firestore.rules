@@ -1,0 +1,25 @@
+rules_version = '2';
+
+service cloud.firestore {
+	match /databases/{database}/documents {
+
+		// True if the signed-in user owns this project
+		function ownsProject(projectData) {
+			return request.auth != null && projectData.ownerId == request.auth.uid;
+		}
+
+		match /projects/{projectId} {
+			// A missing project reads as "not found" instead of an error
+			allow read: if resource == null || ownsProject(resource.data);
+			allow update, delete: if ownsProject(resource.data);
+			allow create: if ownsProject(request.resource.data);
+
+			match /shots/{shotId} {
+				allow read: if ownsProject(get(/databases/$(database)/documents/projects/$(projectId)).data);
+				// getAfter lets a project and its shots be created in one batch (import)
+				allow write: if ownsProject(get(/databases/$(database)/documents/projects/$(projectId)).data)
+					|| ownsProject(getAfter(/databases/$(database)/documents/projects/$(projectId)).data);
+			}
+		}
+	}
+}

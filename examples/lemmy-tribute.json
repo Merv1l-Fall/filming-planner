@@ -1,0 +1,53 @@
+{
+	"name": "Lemmy tribute vlog",
+	"date": "2026-12-26",
+	"notes": "Leave about 08:00, at Valand by 18:00. No soundcheck. Road snacks: check for tree nuts.",
+	"parts": [
+		{
+			"name": "Hook",
+			"goal": "Will I get to play \"Ace of Spades\" with Motörhead's drummer?",
+			"shots": [
+				{ "text": "Practising \"Ace of Spades\", say on camera it might not happen", "types": ["Close-up"], "for": [] },
+				{ "text": "The Mikkey question, to camera (parked or passenger seat)", "types": ["Talking head"], "for": [], "must": true }
+			]
+		},
+		{
+			"name": "Setup",
+			"goal": "Why Lemmy matters to a bass player, and the long road down.",
+			"shots": [
+				{ "text": "Home, bass in hand: why Lemmy matters, 20 to 30 s", "types": ["Talking head"], "for": [] },
+				{ "text": "Practising the \"Stay Clean\" solo, one wide and one on the hands", "types": ["Wide", "Close-up"], "for": ["Sets up later"] },
+				{ "text": "One or two Christmas-at-home moments, short", "types": ["B-roll"], "for": [] },
+				{ "text": "Leaving home, one line on what today is", "types": ["Wide"], "for": [] },
+				{ "text": "Hour counter clips: hour 1, 5, 9", "note": "Phone mounted if you're driving. No filming by hand.", "types": ["B-roll"], "for": ["Transition"] },
+				{ "text": "Introduce the friend in the car", "types": ["Talking head"], "for": [] },
+				{ "text": "Line about last year's \"Heroes\" crowd", "types": ["Talking head"], "for": ["Sets up later"] },
+				{ "text": "Road timelapse from a mounted phone", "types": ["Timelapse"], "for": ["Transition"] },
+				{ "text": "Checkpoints: halfway stop, first Gothenburg sign, parking at Valand", "types": ["B-roll"], "for": ["Transition"] }
+			]
+		},
+		{
+			"name": "Main moment",
+			"goal": "The \"Stay Clean\" solo, and the answer on \"Ace of Spades\".",
+			"shots": [
+				{ "text": "Arrival and load-in, venue from outside", "types": ["Wide"], "for": [] },
+				{ "text": "Warm-up backstage, solo unplugged", "types": ["Close-up"], "for": [] },
+				{ "text": "Backstage: other musicians, setlist on the floor, Motörhead shirts", "types": ["B-roll", "Detail"], "for": [] },
+				{ "text": "The answer on \"Ace of Spades\", film the reaction straight away", "types": ["Talking head"], "for": [], "must": true },
+				{ "text": "Set up two angles: phone on a stand on your side, friend in the crowd", "types": ["Wide"], "for": [] },
+				{ "text": "\"Stay Clean\" solo, both angles rolling", "note": "Meta glasses for POV if you have them. Test on 25 Dec.", "types": ["Wide", "POV"], "for": ["Thumbnail", "Short"], "must": true },
+				{ "text": "\"Ace of Spades\" with Mikkey, if it happens", "types": ["Wide", "POV"], "for": ["Thumbnail"] },
+				{ "text": "Mikkey Dee's set from the side of the stage, if allowed", "types": ["Wide"], "for": [] }
+			]
+		},
+		{
+			"name": "Ending",
+			"goal": "The crowd singing \"Heroes\", and how it felt.",
+			"shots": [
+				{ "text": "End of \"Heroes\": crowd camera turns to the crowd for the last chorus", "note": "Use the crowd camera's sound for the singing.", "types": ["Wide"], "for": ["Payoff"], "must": true },
+				{ "text": "One-take talk to camera after the show", "types": ["Talking head"], "for": [] },
+				{ "text": "A few extra bass close-ups for the Motörhead bass player script", "types": ["Close-up"], "for": [] }
+			]
+		}
+	]
+}
